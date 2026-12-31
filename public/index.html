@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>画像切り替えサイト</title>
+
+    <!-- CSSファイルの読み込み -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>画像切り替え</h1>
+
+        <!-- 画像表示エリア -->
+        <div class="image-container">
+
+            <input type="radio" name="image" id="image1" checked>
+            <input type="radio" name="image" id="image2">
+
+            <img src="images\ソフ研　27年賀状_1.png" class="image img1" alt="表">
+            <img src="images\ソフ研　27年賀状_2.png" class="image img2" alt="裏">
+
+        </div>
+
+        <!-- 切り替えボタン -->
+        <div class="buttons">
+
+            <label for="image1">表</label>
+            <label for="image2">裏</label>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

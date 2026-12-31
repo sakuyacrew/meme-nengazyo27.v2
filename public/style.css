@@ -1,0 +1,79 @@
+
+/* ページ全体 */
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    /* 背景画像 */
+    background-image: url("images/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* 中央配置 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* コンテンツ */
+.container {
+    text-align: center;
+}
+
+/* 画像表示エリア */
+.image-container {
+    position: relative;
+    width: 400px;
+    height: 400px;
+}
+
+/* ラジオボタンを非表示 */
+.image-container input {
+    display: none;
+}
+
+/* 画像の共通設定 */
+.image {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    display: none;
+}
+
+/* 画像切り替え */
+#image1:checked ~ .img1 {
+    display: block;
+}
+
+#image2:checked ~ .img2 {
+    display: block;
+}
+
+/* ボタン */
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons label {
+    display: inline-block;
+
+    padding: 10px 25px;
+    margin: 5px;
+
+    background-color: white;
+    border: 1px solid #333;
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+/* ボタンにマウスを乗せたとき */
+.buttons label:hover {
+    background-color: #dddddd;
+}
