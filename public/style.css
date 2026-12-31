@@ -4,8 +4,12 @@ body {
     margin: 0;
     min-height: 100vh;
 
+    /* フォント設定 */
+    font-family: 'MS-PGothic', 'Meiryo', sans-serif;
+    font-size: 16px;
+
     /* 背景画像 */
-    background-image: url("images/background.png");
+    background-image: url('images/ソフ研　27年賀状_背景2.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
